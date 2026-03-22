@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mon Jeu</title>
+</head>
+<body style="text-align:center; font-family:sans-serif;">
+
+  <h1>🎮 Mon Jeu</h1>
+  <p>Télécharge mon jeu Android :</p>
+
+  <a href="app-relase.apk" download>
+    <button style="font-size:20px; padding:10px;">
+      Télécharger le jeu
+    </button>
+  </a>
+
+</body>
+</html>
